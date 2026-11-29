@@ -161,6 +161,7 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
 .map-card.wide {grid-column:1 / -1}
 .map-card.wide .map-frame {height:560px}
 .map-group {font-size:1.35rem;margin:45px 0 0;padding-bottom:10px;border-bottom:2px solid var(--border)}
+.map-group-note {color:var(--muted);font-size:.95rem;margin:10px 0 0}
 .map-title {padding:20px 25px 14px;border-bottom:1px solid var(--border)}
 .map-number {display:block;color:var(--teal);font-size:.75rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
 .map-title h3 {margin:4px 0 0;font-size:1.15rem}
@@ -524,8 +525,8 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
       <div class="map-frame"><img class="map-img" src="Portfolio/KOGYAE_MAP.jpg" alt="Study Area: Kogyae Strict Nature Reserve, Ghana" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Study Area</span>
-        <p>Location of my MSc study area in Ghana's forest–savanna transition zone.</p>
-        <p class="map-meta">MSc Research · UBC</p>
+        <p>Location of the reserve in Ghana's forest–savanna transition zone, the study area for my MSc research.</p>
+        <p class="map-meta">ArcGIS Pro | WGS 84 / UTM Zone 30N</p>
       </div>
     </article>
 
@@ -533,13 +534,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 2</span>
-        <h3>Land-Use and Land-Cover Map of Kogyae Strict Nature Reserve</h3>
+        <h3>Land-Use and Land-Cover Map of the Kogyae Landscape</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/LULC_KOGYAE.png" alt="Land-Use and Land-Cover Map of Kogyae Strict Nature Reserve" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/LULC_KOGYAE.png" alt="Land-Use and Land-Cover Map of the Kogyae Landscape" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Land Use &amp; Land Cover</span>
-        <p>Land-use and land-cover classification of the forest–savanna landscape in and around Kogyae Strict Nature Reserve, produced with Landsat imagery and Random Forest classification.</p>
-        <p class="map-meta">Landsat · Google Earth Engine · Random Forest</p>
+        <p>Land-use and land-cover classification of the reserve and its surroundings using a Random Forest classifier on Landsat imagery, validated with 549 ground-truth points. Overall accuracy: 91–93%.</p>
+        <p class="map-meta">Python, Google Earth Engine | WGS 84 / UTM Zone 30N</p>
       </div>
     </article>
 
@@ -547,36 +548,39 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 3</span>
-        <h3>Tree-Cover Map of the Kogyae Forest–Savanna Landscape</h3>
+        <h3>Tree-Cover Map of the Kogyae Landscape</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/TREECOVER.png" alt="Tree-Cover Map of the Kogyae Forest–Savanna Landscape" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/TREECOVER.png" alt="Tree-Cover Map of the Kogyae Landscape" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Tree Cover</span>
-        <p>Continuous tree-cover estimates across the forest–savanna landscape, combining UAV imagery, field vegetation measurements, and satellite observations.</p>
-        <p class="map-meta">UAV · Landsat · GEDI · Regression</p>
+        <p>Continuous tree-cover estimates from a regression model combining UAV, Landsat and GEDI data, calibrated with 91 vegetation plots. R² = 0.74.</p>
+        <p class="map-meta">Python, Google Earth Engine | WGS 84 / UTM Zone 30N</p>
       </div>
     </article>
+
+  </div>
+
+  <h3 class="map-group">Climate-Smart Agriculture in Ghana</h3>
+  <p class="map-group-note">Alliance of Bioversity International and CIAT, AICCRA</p>
+  <div class="map-grid">
 
     <!-- MAP 4 -->
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 4</span>
-        <h3>Climate-Smart Agriculture Investment Map of Ghana</h3>
+        <h3>Climate-Smart Agriculture Investment Map of Ghana (2024)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/climate_smart_agriculture.png" alt="Climate-Smart Agriculture Investment Map of Ghana" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/climate_smart_agriculture.png" alt="Climate-Smart Agriculture Investment Map of Ghana (2024)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Interactive Map</span>
-        <p>Interactive web map and dashboard supporting climate-smart agriculture investment prioritization with the Alliance of Bioversity International and CIAT.</p>
+        <p>Interactive map and dashboard showing the regional distribution of climate-smart agriculture initiatives, built to support investment prioritization.</p>
+        <p class="map-meta">ArcGIS</p>
         <div class="project-links">
           <a class="project-link" href="https://aghub.miphost.com/main/leaflet" target="_blank" rel="noopener noreferrer">Open Interactive Map ↗</a>
           <a class="project-link" href="https://aghub.miphost.com/main/dashboard" target="_blank" rel="noopener noreferrer">Dashboard ↗</a>
         </div>
       </div>
     </article>
-
-  </div>
-  <h3 class="map-group">Climate-Smart Agriculture in Ghana</h3>
-  <div class="map-grid">
 
     <!-- MAP 5 -->
     <article class="map-card wide">
@@ -587,8 +591,8 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
       <div class="map-frame"><img class="map-img" src="Portfolio/ghana_ecological_zones.png" alt="Ecological Zones of Ghana" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Ecological Zones</span>
-        <p>Ghana's ecological zones and regional boundaries, with an inset showing Ghana's location in West Africa.</p>
-        <p class="map-meta">ArcGIS · Spatial Analysis · Alliance of Bioversity International and CIAT</p>
+        <p>Ghana's ecological zones and regional boundaries, with a West Africa locator inset.</p>
+        <p class="map-meta">QGIS | WGS 84 / UTM Zone 30N | Data: Forestry Commission of Ghana</p>
       </div>
     </article>
 
@@ -596,13 +600,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card wide">
       <div class="map-title">
         <span class="map-number">Map 6</span>
-        <h3>Regional Distribution of Climate-Smart Agriculture Initiatives by System</h3>
+        <h3>Regional Distribution of CSA Initiatives by Farming System (2024)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/csa_systems_six_panel.png" alt="Regional Distribution of Climate-Smart Agriculture Initiatives by System" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/csa_systems_six_panel.png" alt="Regional Distribution of CSA Initiatives by Farming System (2024)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Comparison</span>
-        <p>Six-panel comparison of climate-smart agriculture initiatives (%) across Ghana's regions: (a) crop production, (b) landless system, (c) mixed system, (d) forestry, (e) livestock management, and (f) fisheries and aquaculture.</p>
-        <p class="map-meta">ArcGIS · Spatial Analysis · Alliance of Bioversity International and CIAT</p>
+        <p>Six-panel comparison of each region's share (%) of initiatives in crop production, landless, mixed, forestry, livestock and fisheries/aquaculture systems.</p>
+        <p class="map-meta">ArcGIS Pro | WGS 84 / UTM Zone 30N | Data: AICCRA/CIAT</p>
       </div>
     </article>
 
@@ -610,13 +614,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 7</span>
-        <h3>Climate-Smart Agriculture Initiatives: Crop Production</h3>
+        <h3>CSA Initiatives: Crop Production (2024)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/csa_crop_production.jpg" alt="Climate-Smart Agriculture Initiatives: Crop Production" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/csa_crop_production.jpg" alt="CSA Initiatives: Crop Production (2024)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Crop Production</span>
-        <p>Regional distribution (%) of climate-smart agriculture initiatives in crop production across Ghana.</p>
-        <p class="map-meta">ArcGIS · Spatial Analysis · Alliance of Bioversity International and CIAT</p>
+        <p>Each region's share (%) of crop-production initiatives.</p>
+        <p class="map-meta">ArcGIS Pro | WGS 84 / UTM Zone 30N | Data: AICCRA/CIAT</p>
       </div>
     </article>
 
@@ -624,13 +628,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 8</span>
-        <h3>Climate-Smart Agriculture Initiatives: Mixed System</h3>
+        <h3>CSA Initiatives: Mixed Crop–Livestock Systems (2024)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/csa_mixed_system.jpg" alt="Climate-Smart Agriculture Initiatives: Mixed System" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/csa_mixed_system.jpg" alt="CSA Initiatives: Mixed Crop–Livestock Systems (2024)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Mixed System</span>
-        <p>Regional distribution (%) of climate-smart agriculture initiatives in mixed crop–livestock systems across Ghana.</p>
-        <p class="map-meta">ArcGIS · Spatial Analysis · Alliance of Bioversity International and CIAT</p>
+        <p>Each region's share (%) of mixed-system initiatives.</p>
+        <p class="map-meta">ArcGIS Pro | WGS 84 / UTM Zone 30N | Data: AICCRA/CIAT</p>
       </div>
     </article>
 
@@ -638,31 +642,33 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 9</span>
-        <h3>Climate-Smart Agriculture Initiatives: Forestry</h3>
+        <h3>CSA Initiatives: Forestry (2024)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/csa_forestry.jpg" alt="Climate-Smart Agriculture Initiatives: Forestry" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/csa_forestry.jpg" alt="CSA Initiatives: Forestry (2024)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Forestry</span>
-        <p>Regional distribution (%) of climate-smart agriculture initiatives in forestry across Ghana.</p>
-        <p class="map-meta">ArcGIS · Spatial Analysis · Alliance of Bioversity International and CIAT</p>
+        <p>Each region's share (%) of forestry-based initiatives.</p>
+        <p class="map-meta">ArcGIS Pro | WGS 84 / UTM Zone 30N | Data: AICCRA/CIAT</p>
       </div>
     </article>
 
   </div>
 
-  <h3 class="map-group">Spatial Analysis &amp; Cartography</h3>
+  <h3 class="map-group">Spatial Analysis and Cartography: UBC Teaching Maps</h3>
+  <p class="map-group-note">Maps 10–14 were prepared as teaching examples for UBC GIS courses, where I guided students through each workflow for their own projects.</p>
   <div class="map-grid">
 
     <!-- MAP 10 -->
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 10</span>
-        <h3>Garibaldi Environmental Impact Map</h3>
+        <h3>Environmental Impact Assessment: Garibaldi, BC (2026)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/Garibaldi Environmental Impact Map.png" alt="Garibaldi Environmental Impact Map" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/Garibaldi Environmental Impact Map.png" alt="Environmental Impact Assessment: Garibaldi, BC (2026)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Environmental Impact</span>
-        <p>Map assessing environmental impacts in the Garibaldi area of British Columbia.</p>
+        <p>Environmental impact assessment of a proposed development site. Buffer zones around the project footprint were overlaid with sensitive features such as watercourses, wildlife habitat and protected areas to identify areas that could be affected.</p>
+        <p class="map-meta">ArcGIS Pro | NAD83 / UTM Zone 10N</p>
       </div>
     </article>
 
@@ -670,12 +676,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 11</span>
-        <h3>Land-Use Map – Garibaldi</h3>
+        <h3>Land-Use Map: Garibaldi, BC (2026)</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/Land Use Map Without Credits.png" alt="Land-Use Map – Garibaldi" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/Land Use Map Without Credits.png" alt="Land-Use Map: Garibaldi, BC (2026)" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Land Use</span>
-        <p>Land-use map showing the distribution of land-use types in the Garibaldi area of British Columbia.</p>
+        <p>Classification of land-use types across the Garibaldi area, used as baseline data for the impact assessment.</p>
+        <p class="map-meta">ArcGIS Pro | NAD83 / UTM Zone 10N</p>
       </div>
     </article>
 
@@ -683,12 +690,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 12</span>
-        <h3>Metro Vancouver Greenness and Rent Analysis</h3>
+        <h3>Urban Greenness and Rent in Metro Vancouver</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/Metro Vancouver Greenness and Rent Analysis.png" alt="Metro Vancouver Greenness and Rent Analysis" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/Metro Vancouver Greenness and Rent Analysis.png" alt="Urban Greenness and Rent in Metro Vancouver" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Urban Analysis</span>
-        <p>Spatial analysis of the relationship between urban greenness and rental costs across Metro Vancouver.</p>
+        <p>Relationship between neighbourhood greenness (mean NDVI from satellite imagery, summarized by census tract using zonal statistics) and median rent, shown as a bivariate choropleth.</p>
+        <p class="map-meta">ArcGIS Pro | NAD83 / UTM Zone 10N | Data: Statistics Canada Census</p>
       </div>
     </article>
 
@@ -696,12 +704,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 13</span>
-        <h3>Rent Cost and Affordability – Metro Vancouver</h3>
+        <h3>Rent Cost and Affordability: Metro Vancouver</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/Rent Cost and Affordability.png" alt="Rent Cost and Affordability – Metro Vancouver" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/Rent Cost and Affordability.png" alt="Rent Cost and Affordability: Metro Vancouver" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Housing</span>
-        <p>Map of rent costs and housing affordability patterns across Metro Vancouver.</p>
+        <p>Choropleth map of median rent and housing affordability (share of households spending 30% or more of income on shelter), by census tract.</p>
+        <p class="map-meta">ArcGIS Pro | NAD83 / UTM Zone 10N | Data: Statistics Canada Census</p>
       </div>
     </article>
 
@@ -709,12 +718,13 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     <article class="map-card">
       <div class="map-title">
         <span class="map-number">Map 14</span>
-        <h3>Four-Panel Canada Projection Map</h3>
+        <h3>Comparing Map Projections: Canada</h3>
       </div>
-      <div class="map-frame"><img class="map-img" src="Portfolio/Four-Panel Canada Projection Map.png" alt="Four-Panel Canada Projection Map" loading="lazy"></div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/Four-Panel Canada Projection Map.png" alt="Comparing Map Projections: Canada" loading="lazy"></div>
       <div class="card-body">
         <span class="tag">Cartography</span>
-        <p>Four-panel comparison of how different map projections represent Canada's shape and area.</p>
+        <p>The same outline of Canada displayed in four map projections, showing how each one distorts shape, area and distance.</p>
+        <p class="map-meta">ArcGIS Pro</p>
       </div>
     </article>
 
