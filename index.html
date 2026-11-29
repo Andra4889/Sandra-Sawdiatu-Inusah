@@ -679,7 +679,7 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
   </div>
 
   <h3 class="map-group">Spatial Analysis and Cartography: UBC Teaching Maps</h3>
-  <p class="map-group-note">Maps 11–15 were prepared as teaching examples for UBC GIS courses, where I guided students through each workflow for their own projects.</p>
+  <p class="map-group-note">Maps 11–16 were prepared as teaching examples for UBC GIS courses, where I guided students through each workflow for their own projects.</p>
   <div class="map-grid">
 
     <!-- MAP 11 -->
@@ -711,9 +711,31 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
     </article>
 
     <!-- MAP 13 -->
-    <article class="map-card">
+    <article class="map-card wide">
       <div class="map-title">
         <span class="map-number">Map 13</span>
+        <h3>Communities Around Garibaldi Provincial Park, BC, by Distance from the Park Boundary</h3>
+      </div>
+      <div class="map-frame"><img class="map-img" src="Portfolio/Fig_SIA_distance_rings_Garibaldi.png" alt="Communities Around Garibaldi Provincial Park, BC, by Distance from the Park Boundary" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">Proximity Analysis</span>
+        <p>Proximity analysis of communities within 10 km of Garibaldi Provincial Park, using distance rings at 1, 3, 5 and 10 km from the park boundary. Community locations (cities, towns, villages and hamlets, including First Nations communities such as Líl̓wat/Mount Currie, Skatin and Q'aLaTKú7eM) were taken from OpenStreetMap as latitude/longitude points, projected to NAD83 / UTM Zone 10N, and grouped by their shortest distance to the boundary. No communities were found within 1 km, 2 at 1–3 km, 4 at 3–5 km and 3 at 5–10 km, including Whistler, Squamish and Pemberton.</p>
+        <div class="map-data">
+          <h4>Garibaldi Communities by Distance (Excel)</h4>
+          <p>Inventory of each community's name, type, coordinates, distance to the park boundary (km) and distance band, with a summary sheet counting communities in each band.</p>
+        </div>
+        <p class="map-meta">Python (GeoPandas) / ArcGIS Pro | NAD83 / UTM Zone 10N | Data: © OpenStreetMap contributors</p>
+        <div class="project-links">
+          <a class="project-link" href="Portfolio/Garibaldi_settlements_by_distance.xlsx" download>Download Excel Table ↓</a>
+          <a class="project-link" href="Portfolio/Fig_SIA_distance_rings_Garibaldi.pdf" target="_blank" rel="noopener noreferrer">View Map (PDF) ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- MAP 14 -->
+    <article class="map-card">
+      <div class="map-title">
+        <span class="map-number">Map 14</span>
         <h3>Urban Greenness and Rent in Metro Vancouver</h3>
       </div>
       <div class="map-frame"><img class="map-img" src="Portfolio/Metro Vancouver Greenness and Rent Analysis.png" alt="Urban Greenness and Rent in Metro Vancouver" loading="lazy"></div>
@@ -724,10 +746,10 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
       </div>
     </article>
 
-    <!-- MAP 14 -->
+    <!-- MAP 15 -->
     <article class="map-card">
       <div class="map-title">
-        <span class="map-number">Map 14</span>
+        <span class="map-number">Map 15</span>
         <h3>Rent Cost and Affordability: Metro Vancouver</h3>
       </div>
       <div class="map-frame"><img class="map-img" src="Portfolio/Rent Cost and Affordability.png" alt="Rent Cost and Affordability: Metro Vancouver" loading="lazy"></div>
@@ -738,10 +760,10 @@ main > section:not(.hero) {min-height:calc(100vh - 74px - 76px)}
       </div>
     </article>
 
-    <!-- MAP 15 -->
+    <!-- MAP 16 -->
     <article class="map-card wide">
       <div class="map-title">
-        <span class="map-number">Map 15</span>
+        <span class="map-number">Map 16</span>
         <h3>Comparing Map Projections: Canada</h3>
       </div>
       <div class="map-frame"><img class="map-img" src="Portfolio/Four-Panel Canada Projection Map.png" alt="Comparing Map Projections: Canada" loading="lazy"></div>
